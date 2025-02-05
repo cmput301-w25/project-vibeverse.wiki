@@ -7,11 +7,16 @@ In our first meeting, we met our TA, who provided us with a briefing on the proj
 * Created and organized user issues on the project board.
 
 Team Members attended:
-Ahmed Zafar, azafar3
-Usaid Ahmed, usaid1
-Munib Moienuddin, moienudd
-Divit Singhal, divit1
-Tanmay Satija, tsatija
+
+* Ahmed Zafar, azafar3
+
+* Usaid Ahmed, usaid1
+
+* Munib Moienuddin, moienudd
+
+* Divit Singhal, divit1
+
+* Tanmay Satija, tsatija
 
 
 
