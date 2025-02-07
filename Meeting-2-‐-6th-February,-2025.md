@@ -30,7 +30,6 @@ In our meeting, our TA briefed us about Project Part 2, and we distributed tasks
 - Scheduled next meeting for Saturday.
 
 **Team Members Attended:**  
-- [Your Team Member Names Here]
 
 * Usaid Ahmed, usaid1
 
