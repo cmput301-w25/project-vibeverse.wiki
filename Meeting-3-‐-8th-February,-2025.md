@@ -21,7 +21,8 @@
 6. **Visual Consistency:**  
    - Should **emoticons and colors** be consistent across all views?  
 7. **Follow Feature:**  
-   - Can a participant **follow another participant’s most recent mood event**?  
+   - Can a participant **follow another participant’s most recent mood event**? 
+   - does the participant follow different users or just their mood events?  
 
 ---
 
