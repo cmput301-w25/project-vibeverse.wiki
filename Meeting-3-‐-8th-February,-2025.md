@@ -41,10 +41,14 @@
 ---
 
 #### **Team Members Attended:**  
-**Usaid Ahmed, usaid1
+* Ahmed Zafar, azafar3
 
-Munib Moienuddin, moienudd
+* Usaid Ahmed, usaid1
 
-Divit Singhal, divit1
+* Munib Moienuddin, moienudd
 
-Tanmay Satija, tsatija**
+* Divit Singhal, divit1
+
+* Tanmay Satija, tsatija
+
+* Syed Ayman Quadri, syedaym1
