@@ -25,7 +25,6 @@ This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025
 
 - **Part 4**
 
-
 ## Installation Guide
 
 1. Clone the repository:
