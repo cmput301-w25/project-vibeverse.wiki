@@ -18,9 +18,9 @@ This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025
 - **Part 1**
   - [Team Members](#team-members)
 - **Part 2**
-  - [CRC-Cards (Object-Oriented Analysis)](#project-milestones)
-  - [Product Backlog](#project-milestones)
-  - [User Interface Mockups and Storyboard Sequences](#project-milestones)
+  - [[CRC-Cards|CRC-Cards (Object-Oriented Analysis)]]
+  - [Product Backlog]
+  - [User Interface Mockups and Storyboard Sequences]
 - **Part 3**
 
 - **Part 4**
