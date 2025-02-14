@@ -8,7 +8,8 @@
 insert image here
 
 ## Storyboard
-![storyboard](https://github.com/user-attachments/assets/9fc7d8b1-6d6c-43f0-aea5-30cb08b8a9aa)
+<img width="458" alt="storyboard" src="https://github.com/user-attachments/assets/c7269a0b-155a-4fa4-9082-345f922fb523" />
+
 
 If you want to preview the design please visit [this](https://www.figma.com/proto/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. 
 
