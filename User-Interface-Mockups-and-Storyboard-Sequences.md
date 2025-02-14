@@ -1,4 +1,4 @@
-# Project Part 2 Storyboard and UI Mockup# 
+# Project Part 2 Storyboard and UI Mockup
 
 > NOTE 1: Images are lossless so it might take a second to render.
 
