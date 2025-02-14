@@ -20,6 +20,3 @@ Also to view the entire design file please visit [this](https://www.figma.com/de
 
 ### Citation for Software Used:
 Utilized [Figma](https://www.figma.com/) to create the mockups.
-
-### Citation for Design:
-insert citations here
