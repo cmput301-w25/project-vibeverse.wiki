@@ -8,7 +8,7 @@
 insert image here
 
 ## Storyboard
-insert image here
+![storyboard](https://drive.google.com/file/d/1hhnxK5ui8tW5DPwolAM_g_wEVuoljdKa/view?usp=sharing)
 
 ### Citation for Software Used:
 Utilized [Figma](https://www.figma.com/) to create the mockups.
