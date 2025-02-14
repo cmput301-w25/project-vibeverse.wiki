@@ -8,7 +8,10 @@
 insert image here
 
 ## Storyboard
-![storyboard](https://drive.google.com/file/d/1hhnxK5ui8tW5DPwolAM_g_wEVuoljdKa/view?usp=sharing)
+![storyboard](https://github.com/user-attachments/assets/9fc7d8b1-6d6c-43f0-aea5-30cb08b8a9aa)
+
+If you want to preview the design please visit [this](https://www.figma.com/proto/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url.
+
 
 ### Citation for Software Used:
 Utilized [Figma](https://www.figma.com/) to create the mockups.
