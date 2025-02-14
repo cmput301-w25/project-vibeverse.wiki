@@ -16,7 +16,7 @@ If you want to preview the design please visit [this](https://www.figma.com/prot
 
 _Note: You have to press the "login using Google" button to simulate the login and go to the home page of the app. The bottom NavBar functionality has been implemented only on the home page as it is the same across the app. If, at any point, you enter a page on the app and wish to go back to access a different section, press the restart preview button that should be showing on the bottom right to get back to the log-in page._
 
-Also to view the entire design file please visit [this](https://www.figma.com/design/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. (If you want to view the connections between different frames/pages please press Shift + E on your keyboard)
+Also to view the entire design file in please visit [this](https://www.figma.com/design/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. You can switch to the prototype tab and zoom in as needed to see the connections. (If you want to view the connections between different frames/pages please press Shift + E on your keyboard)
 
 
 ### Citation for Software Used:
