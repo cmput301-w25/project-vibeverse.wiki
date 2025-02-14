@@ -5,10 +5,11 @@
 > NOTE 2: Please open the images in a new tab if unable to zoom in.
 
 ## User Interface Mockups
-insert image here
+![Team VibeVerse (Copy) (2) (1)](https://github.com/user-attachments/assets/9ecd7cb9-e45d-494a-913d-12d77480dd1b)
 
 ## Storyboard
 <img width="458" alt="storyboard" src="https://github.com/user-attachments/assets/c7269a0b-155a-4fa4-9082-345f922fb523" />
+
 
 
 If you want to preview the design please visit [this](https://www.figma.com/proto/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. 
