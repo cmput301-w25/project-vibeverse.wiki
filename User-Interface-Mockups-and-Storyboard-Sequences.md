@@ -10,7 +10,9 @@ insert image here
 ## Storyboard
 ![storyboard](https://github.com/user-attachments/assets/9fc7d8b1-6d6c-43f0-aea5-30cb08b8a9aa)
 
-If you want to preview the design please visit [this](https://www.figma.com/proto/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. (Press the "login using Google" button to simulate the login and go to the home page of the app. The bottom NavBar functionality has been implemented only on the home page as it is the same across the app. If, at any point, you enter a page on the app and wish to go back to access a different section, press the restart preview button that should be showing on the bottom right to get back to the log-in page.)
+If you want to preview the design please visit [this](https://www.figma.com/proto/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url. 
+
+_Note: You have to press the "login using Google" button to simulate the login and go to the home page of the app. The bottom NavBar functionality has been implemented only on the home page as it is the same across the app. If, at any point, you enter a page on the app and wish to go back to access a different section, press the restart preview button that should be showing on the bottom right to get back to the log-in page._
 
 Also to view the entire design file please visit [this](https://www.figma.com/design/stN817T04dbGJvE06gYZtk/Team-VibeVerse?node-id=0-1&t=g1P8wecC8hgIPaIs-1) url.
 
