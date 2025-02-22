@@ -15,7 +15,9 @@
 
 ## Potential "Wow" Factors:  
 - Visual consistency across all UI components.  
-- User profile page for viewing other users.  
+- User profile page for viewing other users.
+- Using queues to implement a notification system for the app. 
+
 - Background color slider with gradient effect.  
 
 ## Next Steps:  
