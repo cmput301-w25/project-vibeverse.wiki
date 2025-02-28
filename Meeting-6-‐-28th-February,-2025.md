@@ -30,4 +30,4 @@
 - **Munib Moienuddin** (moienudd)  
 - **Divit Singhal** (divit1)  
 - **Tanmay Satija** (tsatija)  
-- **Ayman Khan** (aymank)  
+- **Syed Ayman Quadri** (syedaym1)  
