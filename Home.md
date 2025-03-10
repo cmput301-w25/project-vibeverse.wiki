@@ -23,6 +23,7 @@ This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025
   - [[User Interface Mockups and Storyboard Sequences]]
 - **Part 3**
   - [[Updated User Interface Mockups]]
+  - [[UML Diagram]]
 
 - **Part 4**
 
