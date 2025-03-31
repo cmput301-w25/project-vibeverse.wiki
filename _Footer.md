@@ -1,1 +1,0 @@
-![hHlPSkCsyjrL_WVMl4IJQ9na7rqfL-HhHXNPrahopEpJ54r24cAAvFBmsCdctxSRP-EWh1ml5Wbq0zsDlWd_t7Pfq_Mx8ld87zX7rhJi-AXzv6MTDkakoOgqRITTr_27lcFJh2gN_3UM_71yT7pqJN9HDIovgN9M91S8oDhZ8u6HJB8jPqzinyek-VtuA4dU9KjOfDmaF1ydPRfZuoHdRT](https://github.com/user-attachments/assets/afb91102-5f63-4418-85a8-f937bf99d12b)
