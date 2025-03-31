@@ -5,6 +5,8 @@
 > NOTE 2: Please open the images in a new tab if unable to zoom in.
 
 ## User Interface Mockups
+![Team VibeVerse (Copy) (9) (2)](https://github.com/user-attachments/assets/070e0037-869c-431d-998e-62b7f78c8d10)
+![Team VibeVerse (Copy) (10) (2)](https://github.com/user-attachments/assets/d99af9e7-3b5a-4343-9599-41c823f65efa)
 
 
 ### Citation for Software Used:
